@@ -1,0 +1,245 @@
+React Questions
+1. What are all the hooks you know?
+
+Common React Hooks:
+
+Basic Hooks
+
+useState – manage component state
+
+useEffect – perform side effects (API, timers)
+
+useContext – access global state
+
+useRef – access DOM or store mutable value
+
+useReducer – complex state management
+
+Performance Hooks
+
+useMemo – memoize calculated values
+
+useCallback – memoize functions
+
+Advanced Hooks
+
+useLayoutEffect
+
+useImperativeHandle
+
+useDebugValue
+
+Example:
+
+const [count, setCount] = useState(0);
+
+2. What is the use of Frontend?
+
+Frontend is used to build the user interface (UI) of a website or application.
+
+Main responsibilities:
+
+Display data to users
+
+Handle user input
+
+Send requests to backend
+
+Show results from backend
+
+Example technologies:
+
+HTML
+
+CSS
+
+JavaScript
+
+React
+
+Example:
+
+User fills login form → frontend sends data to backend → backend verifies → response shown on UI.
+
+3. Difference between React and JavaScript
+JavaScript	React
+Programming language	JavaScript library
+Used for general scripting	Used for building UI
+Works directly with DOM	Uses Virtual DOM
+Can build full logic	Focuses mainly on frontend UI
+
+Example:
+
+JavaScript DOM update:
+
+document.getElementById("title").innerText = "Hello";
+
+React:
+
+<h1>Hello</h1>
+
+4. What is CSR (Client Side Rendering)?
+
+CSR means rendering happens in the browser.
+
+Process:
+
+Browser loads HTML + JS
+
+React runs in browser
+
+React builds UI dynamically
+
+Advantages:
+
+Faster navigation
+
+Smooth UI updates
+
+Less server load
+
+Example frameworks:
+
+React
+
+Vue
+
+Angular
+
+5. How do you pass data to backend?
+
+Frontend sends data using HTTP requests.
+
+Common methods:
+
+fetch()
+
+axios
+
+Example:
+
+fetch("http://localhost:5000/api/user", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({ name: "John" })
+});
+
+Steps:
+
+Frontend → API request → Backend → Database → Response → Frontend UI
+
+ Node.js Questions
+1. What is Node?
+
+Node.js is a JavaScript runtime environment that allows JavaScript to run outside the browser.
+
+It is mainly used for:
+
+Backend development
+
+Server creation
+
+API building
+
+Example:
+
+console.log("Running in Node.js");
+
+2. What are the imported modules in Node?
+
+Common Node modules:
+
+Core Modules
+
+fs – File system
+
+http – Create server
+
+path – Handle file paths
+
+os – Operating system info
+
+events – Event handling
+
+Example:
+
+const fs = require("fs");
+
+External Modules
+
+express
+
+mongoose
+
+dotenv
+
+cors
+
+nodemon
+
+3. Difference between Node and JavaScript
+JavaScript	Node.js
+Language	Runtime environment
+Runs in browser	Runs on server
+Handles UI	Handles backend
+Uses DOM	No DOM
+
+Example:
+
+JavaScript → frontend
+Node.js → backend
+
+4. What is a server?
+
+A server is a computer or software that provides services to clients.
+
+Example:
+
+User → sends request → server processes → sends response.
+
+Example server in Node:
+
+const http = require("http");
+
+http.createServer((req, res) => {
+  res.end("Hello Server");
+}).listen(3000);
+
+5. Backend process in Node
+
+Backend process flow:
+
+1 Client sends request
+2 Server receives request
+3 Route handles request
+4 Controller processes logic
+5 Database operation
+6 Response sent back
+
+Example flow:
+
+Frontend
+   ↓
+API request
+   ↓
+Server (Node + Express)
+   ↓
+Route
+   ↓
+Controller
+   ↓
+Database
+   ↓
+Response
+
+Example:
+
+app.get("/users", (req, res) => {
+  res.json({ name: "John" });
+
+
+
+
+});
